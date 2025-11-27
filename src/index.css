@@ -1,0 +1,31 @@
+/* src/index.css */
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* Import Font dari Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@400;600&display=swap');
+
+/* --- TAMBAHKAN CSS RESET INI --- */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  /* Baris kunci ini mencegah scroll horizontal */
+  overflow-x: hidden; 
+}
+
+/* --- Akhir dari CSS Reset --- */
+
+/* Animasi global & scroll halus */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+}
